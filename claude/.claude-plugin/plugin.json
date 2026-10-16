@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "jack",
+  "displayName": "Jack",
+  "version": "1.0.0",
+  "description": "Jack, the job search specialist from Jack & Jill: build your career profile and private search brief, and find roles that fit.",
+  "author": {
+    "name": "Jack & Jill",
+    "email": "support@jackandjill.ai",
+    "url": "https://www.jackandjill.ai"
+  },
+  "homepage": "https://www.jackandjill.ai",
+  "repository": "https://github.com/Jack-and-Jill-AI/jack-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "jobs",
+    "job-search",
+    "recruiting",
+    "careers",
+    "candidates"
+  ]
+}
