@@ -14,7 +14,7 @@ This repository is a mirror. The plugin is generated in Jack & Jill's main repos
 `platform_service/scripts/export_jack_plugin.py`, and every merge to its `main` that changes
 `platform_service/plugins/jack/` pushes the result here. A ruleset rejects every other push and
 pull request merge, so make changes in the main repository instead. Version
-1.0.0 is the current release.
+1.0.1 is the current release.
 
 ## Release zips
 
