@@ -8,15 +8,14 @@ Claude and ChatGPT.
 | `claude/`  | Claude: chat, Cowork, Claude Code | Anthropic's directory, which reads this folder                 |
 | `chatgpt/` | ChatGPT and Codex                 | A zip of this folder, uploaded to OpenAI's plugin directory    |
 
-## Don't change this repository
+The plugin runs nothing on your computer. It adds one skill and connects to Jack's MCP server at
+`https://platform.jackandjill.ai/mcp/jack/v1/`, where you sign in with OAuth.
 
-This repository is a mirror. The plugin is generated in Jack & Jill's main repository by
-`platform_service/scripts/export_jack_plugin.py`, and every merge to its `main` that changes
-`platform_service/plugins/jack/` pushes the result here. A ruleset rejects every other push and
-pull request merge, so make changes in the main repository instead. Version
-1.0.1 is the current release.
+## About this repository
 
-## Release zips
+Version 1.0.2 is the current release. The files here are generated from Jack & Jill's main
+repository and each release replaces them, so we can't merge pull requests. For help or to report
+a problem, email support@jackandjill.ai.
 
-The `Jack plugin` workflow in the main repository builds `jack-chatgpt-<version>.zip` and
-`jack-claude-<version>.zip` on every run and keeps them as workflow artifacts.
+- Privacy policy: https://www.jackandjill.ai/privacy
+- Terms of service: https://www.jackandjill.ai/terms

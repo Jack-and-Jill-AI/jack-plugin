@@ -12,7 +12,7 @@ He finds jobs that fit your experience and meet your non-negotiables. He weighs 
 
 With Jack doing the manual job searching for you, you spend less time doomscrolling late at night and avoid applying to outdated job listings. He will proactively send you matches so you don’t miss out during a busy working week.
 
-Jack has access to a database of 15M+ open roles, so you identify jobs beyond LinkedIn and before they get advertised publicly.
+Jack has access to a database of 15M+ open roles, so you can find jobs beyond LinkedIn.
 
 Some jobs may come with a direct introduction.
 
