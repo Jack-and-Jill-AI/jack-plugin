@@ -30,7 +30,9 @@ a password or key into the chat.
 Once you're signed in, Claude can read and update your Jack profile and your private job search
 brief, change whether hiring managers on the Jack network can see you, show the roles on your
 radar, search public job postings on your brief, and request an introduction to a company when you
-ask for one. Everything the plugin sends goes to Jack & Jill at `platform.jackandjill.ai` and nowhere else.
+ask for one. It can also keep track of the roles you save, apply to and pass on, keep your notes
+and cover letters with them, and look up what a role pays. Everything the plugin sends goes to
+Jack & Jill at `platform.jackandjill.ai` and nowhere else.
 
 ## Privacy and support
 

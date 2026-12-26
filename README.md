@@ -14,7 +14,7 @@ account, and sign in with OAuth to use Jack.
 
 ## About this repository
 
-Version 1.0.3 is the current release. The files here are generated from Jack & Jill's main
+Version 1.1.0 is the current release. The files here are generated from Jack & Jill's main
 repository and each release replaces them, so we can't merge pull requests. For help or to report
 a problem, email support@jackandjill.ai.
 
