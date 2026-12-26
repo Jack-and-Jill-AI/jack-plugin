@@ -23,13 +23,14 @@ Jack also highlights jobs at companies hiring with Jill, his colleague who works
 The plugin adds one skill, `jack`, and connects Claude to Jack's remote MCP server at
 `https://platform.jackandjill.ai/mcp/jack/v1/`. It runs nothing on your computer: no local server, hooks, scripts or commands.
 
-The first time Claude uses Jack, it asks you to sign in to Jack & Jill. Sign-in uses OAuth, so
-you never paste a password or key into the chat.
+Claude can search open roles and companies without an account. The first time you ask for something
+on your Jack account, it asks you to sign in to Jack & Jill. Sign-in uses OAuth, so you never paste
+a password or key into the chat.
 
 Once you're signed in, Claude can read and update your Jack profile and your private job search
 brief, change whether hiring managers on the Jack network can see you, show the roles on your
-radar, search public job postings, and request an introduction to a company when you ask for one.
-Everything the plugin sends goes to Jack & Jill at `platform.jackandjill.ai` and nowhere else.
+radar, search public job postings on your brief, and request an introduction to a company when you
+ask for one. Everything the plugin sends goes to Jack & Jill at `platform.jackandjill.ai` and nowhere else.
 
 ## Privacy and support
 

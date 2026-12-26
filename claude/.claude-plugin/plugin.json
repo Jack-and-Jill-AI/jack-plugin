@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "jack",
   "displayName": "Jack",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Jack, the job search specialist from Jack & Jill: build your career profile and private search brief, and find roles that fit.",
   "author": {
     "name": "Jack & Jill",

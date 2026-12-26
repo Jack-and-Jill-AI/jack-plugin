@@ -9,11 +9,12 @@ Claude and ChatGPT.
 | `chatgpt/` | ChatGPT and Codex                 | A zip of this folder, uploaded to OpenAI's plugin directory    |
 
 The plugin runs nothing on your computer. It adds one skill and connects to Jack's MCP server at
-`https://platform.jackandjill.ai/mcp/jack/v1/`, where you sign in with OAuth.
+`https://platform.jackandjill.ai/mcp/jack/v1/`, where you can search roles and companies without an
+account, and sign in with OAuth to use Jack.
 
 ## About this repository
 
-Version 1.0.2 is the current release. The files here are generated from Jack & Jill's main
+Version 1.0.3 is the current release. The files here are generated from Jack & Jill's main
 repository and each release replaces them, so we can't merge pull requests. For help or to report
 a problem, email support@jackandjill.ai.
 
